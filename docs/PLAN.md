@@ -89,11 +89,11 @@ Add the API client and types, the router and layout, and the brand styles.
 
 Success criteria:
 
-- [ ] `npm run check:ts` is green.
-- [ ] `npm run dev`, then localhost:5173 shows all 25 claims with their states; CLM-1001 opens in full with no decision yet.
-- [ ] While `uv run -m agent CLM-1001` runs, the claim page changes to in progress, then decided, and each step appears within two seconds.
-- [ ] A decided claim shows the outcome, payout, explanation and policy section; a claim waiting for sign-off shows the blocked payment callout.
-- [ ] The pages follow the brand's fonts, colors and wording.
+- [x] `npm run check:ts` is green.
+- [x] `npm run dev`, then localhost:5173 shows all 25 claims with their states; CLM-1001 opens in full with no decision yet.
+- [x] While `uv run -m agent CLM-1001` runs, the claim page changes to in progress, then decided, and each step appears within two seconds.
+- [x] A decided claim shows the outcome, payout, explanation and policy section; a claim waiting for sign-off shows the blocked payment callout.
+- [x] The pages follow the brand's fonts, colors and wording.
 
 ## Phase 5: Instructions page and end-to-end tests
 

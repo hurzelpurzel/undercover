@@ -25,7 +25,11 @@ The UnderCover Agent in `agent/`, a LangChain `create_agent` on OpenRouter. It r
 
 ## Dashboard
 
-The skeleton page in `dashboard/` still shows whether the backend is up.
+React, Vite and TypeScript, read only, at localhost:5173.
+
+- `/` is the claims queue, refreshed every two seconds, with each claim's status and decision.
+- `/claims/:claimId` is the claim in full: the story, the items, the documents, the policy and customer, the decision with its reasons, the payment, and the agent's steps. It refreshes every 1.5 seconds while open.
+- The brand's light and dark colours, Instrument Sans, Instrument Serif and JetBrains Mono.
 
 ## Commands
 
