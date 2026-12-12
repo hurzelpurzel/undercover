@@ -20,7 +20,9 @@ export default defineConfig(
     linterOptions: { reportUnusedDisableDirectives: "error" },
     languageOptions: {
       parserOptions: {
-        projectService: true,
+        projectService: {
+          allowDefaultProject: ["e2e/reset.mjs"],
+        },
         tsconfigRootDir: import.meta.dirname,
       },
     },

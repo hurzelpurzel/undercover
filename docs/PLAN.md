@@ -102,10 +102,10 @@ Success criteria:
 
 Success criteria:
 
-- [ ] `/instructions` shows the prompt and has no input, textarea or save control.
-- [ ] `npm run e2e` passes the four tests.
-- [ ] `npm run check:ts` is green.
-- [ ] No test in `backend`, `agent`, `dashboard` or `e2e` calls a real model.
+- [x] `/instructions` shows the prompt and has no input, textarea or save control.
+- [x] `npm run e2e` passes the four tests.
+- [x] `npm run check:ts` is green.
+- [x] No test in `backend`, `agent`, `dashboard` or `e2e` calls a real model.
 
 ## Phase 6: The queue, the docs and the final check
 

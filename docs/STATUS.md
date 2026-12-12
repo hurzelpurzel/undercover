@@ -36,4 +36,5 @@ React, Vite and TypeScript, read only, at localhost:5173.
 - `uv sync` and `npm install` install everything.
 - `npm run dev` starts the backend on port 8000 and the dashboard on port 5173.
 - `uv run -m backend.seed` resets the claims queue.
-- `npm run check` runs every check.
+- `npm run check` runs every check, including the end-to-end tests.
+- `npm run e2e` runs only the end-to-end tests. They start their own backend on port 8001 with a fresh database in `e2e/` and their own dashboard on port 5174, so they never touch the development database or call a model.
