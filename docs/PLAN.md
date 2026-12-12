@@ -115,11 +115,11 @@ Success criteria:
 
 Success criteria:
 
-- [ ] `uv run -m agent` works the waiting claims in queue order and the dashboard shows the decisions and steps.
-- [ ] `uv run -m backend.seed` returns the queue to 25 waiting claims.
-- [ ] `npm run check` is green from end to end: ruff, pyright, pytest coverage, Prettier, ESLint, tsc, vitest coverage and Playwright.
-- [ ] `docs/STATUS.md` describes the built product and its commands.
-- [ ] Every phase has its own commit.
+- [x] `uv run -m agent` works the waiting claims in queue order and the dashboard shows the decisions and steps.
+- [x] `uv run -m backend.seed` returns the queue to 25 waiting claims.
+- [x] `npm run check` is green from end to end: ruff, pyright, pytest coverage, Prettier, ESLint, tsc, vitest coverage and Playwright.
+- [x] `docs/STATUS.md` describes the built product and its commands.
+- [x] Every phase has its own commit.
 
 ## Out of scope
 
