@@ -1,10 +1,31 @@
 # Status
 
-A hello-world skeleton with every check in place:
+The backend is built. The agent and the dashboard are still the hello-world skeleton.
 
-- `backend/`: one route, `GET /api/health`
-- `agent/`: the entry point `run(claim_id, thread_id)`, with one tool that calls the health route
-- `dashboard/`: one page that shows whether the backend is up
-- `e2e/`: one test of that page
+## Backend
 
-Nothing of UnderCover is built yet. Update this file as you build.
+FastAPI and SQLite, seeded from `data/`: 25 claims, 50 policies, 49 customers, the $1,000 approval limit and the policy wording. `uv run -m backend.seed` rebuilds it and the backend seeds an empty database on startup.
+
+Operations, each with an `operation_id`, a one-line docstring and no optional inputs:
+
+- `GET /api/claims`, `GET /api/claims/{claim_id}`, `GET /api/claims/{claim_id}/steps`
+- `POST /api/claims/{claim_id}/start`, `POST /api/claims/{claim_id}/steps`
+- `POST /api/claims/{claim_id}/decision`, `POST /api/claims/{claim_id}/payment`
+- `GET /api/policy-wording`, `GET /api/agent/instructions`, `GET /api/health`
+
+A claim is waiting, in progress, waiting for sign-off or decided. An approval over $1,000 goes to waiting for sign-off, and the payment operation refuses it even when the agent calls it directly.
+
+## Agent
+
+The skeleton entry point in `agent/` still calls only the health route.
+
+## Dashboard
+
+The skeleton page in `dashboard/` still shows whether the backend is up.
+
+## Commands
+
+- `uv sync` and `npm install` install everything.
+- `npm run dev` starts the backend on port 8000 and the dashboard on port 5173.
+- `uv run -m backend.seed` resets the claims queue.
+- `npm run check` runs every check.
