@@ -1,6 +1,6 @@
 # Status
 
-The backend is built. The agent and the dashboard are still the hello-world skeleton.
+The pilot is built: the backend, the dashboard and the UnderCover Agent. It works the claims queue from the command line, and the dashboard shows every claim, its decision and the agent's steps.
 
 ## Backend
 
