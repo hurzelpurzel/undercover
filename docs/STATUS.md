@@ -17,7 +17,11 @@ A claim is waiting, in progress, waiting for sign-off or decided. An approval ov
 
 ## Agent
 
-The skeleton entry point in `agent/` still calls only the health route.
+The UnderCover Agent in `agent/`, a LangChain `create_agent` on OpenRouter. It reads its instructions from the backend, starts a claim, reads the claim and the policy wording through the API, records a decision and pays an approval. Every tool call leaves a step on the claim.
+
+- `uv run -m agent CLM-1001` works one claim.
+- `uv run -m agent` works every waiting claim in queue order.
+- The model is `openai/gpt-6-luna` with low reasoning, or the model in `MODEL_NAME`.
 
 ## Dashboard
 

@@ -70,11 +70,11 @@ Rework `agent/main.py` and add `agent/__main__.py`.
 
 Success criteria:
 
-- [ ] The stub-model test decides CLM-1001, pays it and leaves it `decided` with a payment and steps.
-- [ ] The stub-model over-limit test leaves CLM-1002 `waiting_for_sign_off`, with no payment and a sign-off message in the tool result.
-- [ ] `uv run -m agent CLM-1001` with `OPENROUTER_API_KEY` present prints a decision line, and `GET /api/claims/CLM-1001` then shows the decision and steps.
-- [ ] `uv run -m backend.seed` resets the queue afterwards.
-- [ ] `npm run check:python` is green.
+- [x] The stub-model test decides CLM-1001, pays it and leaves it `decided` with a payment and steps.
+- [x] The stub-model over-limit test leaves CLM-1002 `waiting_for_sign_off`, with no payment and a sign-off message in the tool result.
+- [x] `uv run -m agent CLM-1001` with `OPENROUTER_API_KEY` present prints a decision line, and `GET /api/claims/CLM-1001` then shows the decision and steps.
+- [x] `uv run -m backend.seed` resets the queue afterwards.
+- [x] `npm run check:python` is green.
 
 ## Phase 4: The dashboard queue and claim page
 
